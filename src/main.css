@@ -1,0 +1,81 @@
+:root {
+    --white: #E6E6E6;
+    --gray: #6C8480;
+    --darkGreen: #404E3b;
+    --medGreen: #7b9669;
+    --lightGreen: #BAC8B1;
+}
+
+html {
+    font-family: "Tomorrow", sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: var(--white);
+    color: var(--darkGreen);
+}
+
+h1 {
+    display: block;
+    margin: 1rem;
+    font-size: 2rem;
+    color: var(--darkGreen);
+}
+
+li {
+    font-size: 1.5rem;
+}
+
+table, td {
+    margin: 1rem;
+    padding: 0.5rem 0.5rem 0 0.5rem;
+    border-collapse: collapse;
+    font-size: 1.5rem;
+    /* border: 0.2rem solid var(--lightGreen); */
+}
+
+.clade {
+    border: 0 solid var(--darkGreen);
+    border-width: 0 0 0.2rem 0;
+}
+
+label {
+    display: block;
+    font-size: 1.75rem;
+    margin: .75rem;
+}
+
+button {
+    margin: 1rem 0.5rem;
+    font-size: 1.25rem;
+    background-color: var(--medGreen);
+    border: 0.15rem solid var(--darkGreen);
+    color: var(--darkGreen);
+}
+
+input {
+    background-color: var(--lightGreen);
+    display: block;
+    margin: 1rem;
+    font-size: 1.25rem;
+    border: 0.15rem solid var(--darkGreen);
+    color: var(--darkGreen);
+}
+
+hr {
+    margin: 0 2rem;
+}
+
+.nav {
+    background-color: var(--medGreen);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav h1, p {
+    margin: 0;
+    padding: 0.75rem;
+    font-size: 2.5rem;
+}
