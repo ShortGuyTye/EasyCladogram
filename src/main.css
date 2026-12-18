@@ -16,6 +16,10 @@ body {
     color: var(--darkGreen);
 }
 
+form {
+    margin: 1rem
+}
+
 h1 {
     display: block;
     margin: 1rem;
@@ -57,6 +61,14 @@ label {
     cursor: pointer;
 }
 
+.submitButton:disabled {
+  background-color: var(--white);
+  color: var(--gray);
+  border-color: var(--gray);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
 input {
     background-color: var(--lightGreen);
     display: flex;
@@ -68,6 +80,11 @@ input {
 
 input [type=number] {
     display: flex;
+}
+
+input[type="checkbox"] {
+  width: 1.5rem;
+  height: 1.5rem;
 }
 
 hr {
@@ -85,14 +102,15 @@ hr {
 }
 
 .nav h1, p {
-    margin: 0;
+    margin: 0 1rem;
     padding: 0.75rem;
     font-size: 2.5rem;
     cursor: pointer;
 }
 
 .accordion {
-    width: 50%;
+    min-width: 50%;
+    width:fit-content;
 }
 
 .accordion button {
@@ -104,24 +122,63 @@ hr {
   border: 0 solid var(--gray);
   border-width: 0.15rem 0;
   transition: 0.4s;
-  padding: 0.25rem 2rem;
+  padding: 0.25rem 1rem;
   margin: 1rem 0 0 0.5rem;
   display: block;
   font-size: 1.5rem;
 }
 
-.active button, .accordion:hover button {
-  background-color: var(--medGreen);
-  color: var(--darkGreen);
-  border-color: var(--darkGreen);
+.accordion:hover button {
+  background-color: var(--medGreen) !important;
+  color: var(--darkGreen) !important;
+  border-color: var(--darkGreen) !important;
 }
 
 .optionsPanel {
-  padding: 0 18px;
   background-color: var(--lightGreen);
   display: none;
   overflow: hidden;
   width: 100%;
   margin: 0 0.5rem;
   box-sizing: border-box;
+  justify-content:space-around;
+  align-items: center;
+  text-align: center;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0.5rem;
+}
+
+.options > * {
+    font-size: 1rem;
+    margin: 0.25rem;
+}
+
+/* Spinner from https://cssloaders.github.io/#circle */
+.spinner {
+  --size: 1px;
+
+  width: calc(48 * var(--size));
+  height: calc(48 * var(--size));
+  border: calc(5 * var(--size)) solid var(--lightGreen);
+  border-bottom-color: var(--darkGreen);
+  border-radius: 50%;
+  display: block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+  margin: 0 0 1rem 1rem;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }

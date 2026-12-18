@@ -2,15 +2,12 @@
 ---
 1. Autocomplete for search
 2. Common name option for search
-3. Common name option for clade
-4. Suggestions for no matches
-5. Add options for ranks
-6. Add way for removal of nodes
-7. More Pages? Plants specific one perhaps?
-8. Save state of last used number of levels
-9. Do something with settings
-10. Add loading circle
-11. Clean up style
+3. Suggestions for no matches
+4. Add options for ranks
+5. Add way for removal of nodes
+6. More Pages? Plants specific one perhaps?
+7. Do something with settings
+8. Clean up style
 
 # INFO
 --- 

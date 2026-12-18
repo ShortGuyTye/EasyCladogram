@@ -37,16 +37,21 @@ function place(node, depth, start, table) {
     }
 }
 
-function buildRows(table) {
+function buildRows(table, commonName) {
     return table.map((row, i) => (
         <tr key={i}>
             {row.map((cell, j) => {
+                let name;
                 const classes = [];
                 if (cell.node) classes.push("clade");
                 if (cell.bracket) classes.push("bracket");
+                if (commonName && cell.node?.commonName) {
+                    const fixedCommon = cell.node?.commonName
+                    name = fixedCommon?.charAt(0).toUpperCase() + fixedCommon?.slice(1) + " (" + cell.node?.name + ")"
+                } else name = cell.node?.name
                 return (
                     <td key={j} className={classes.join(" ")}>
-                        {cell.node?.name}
+                        {name}
                     </td>
                 );
             })}
@@ -56,8 +61,8 @@ function buildRows(table) {
 
 function Cladogram() {
     const { state } = useLocation();
-    const root = state?.root;
-    if (!root) {
+    const { root, cName: commonName } = state ?? {}
+        if (!root) {
         return <><Nav /><p>No data, go back and search.</p></>;
     }
 
@@ -75,7 +80,7 @@ function Cladogram() {
             <Nav />
             <h1>{root.name}</h1>
             <table>
-                <tbody>{buildRows(table)}</tbody>
+                <tbody>{buildRows(table, commonName)}</tbody>
             </table>
         </>
     );
