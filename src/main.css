@@ -32,12 +32,14 @@ table, td {
     padding: 0.5rem 0.5rem 0 0.5rem;
     border-collapse: collapse;
     font-size: 1.5rem;
-    /* border: 0.2rem solid var(--lightGreen); */
 }
 
-.clade {
-    border: 0 solid var(--darkGreen);
-    border-width: 0 0 0.2rem 0;
+td.clade {
+    border-bottom: 0.2rem solid var(--darkGreen);
+}
+
+.bracket {
+    border-left: 0.2rem solid var(--darkGreen);
 }
 
 label {
@@ -46,25 +48,33 @@ label {
     margin: .75rem;
 }
 
-button {
-    margin: 1rem 0.5rem;
+.submitButton {
+    margin: 0rem 0.5rem;
     font-size: 1.25rem;
     background-color: var(--medGreen);
     border: 0.15rem solid var(--darkGreen);
     color: var(--darkGreen);
+    cursor: pointer;
 }
 
 input {
     background-color: var(--lightGreen);
-    display: block;
+    display: flex;
     margin: 1rem;
     font-size: 1.25rem;
     border: 0.15rem solid var(--darkGreen);
     color: var(--darkGreen);
 }
 
+input [type=number] {
+    display: flex;
+}
+
 hr {
     margin: 0 2rem;
+    border: 0;
+    height: 0.15rem;
+    background-color: var(--gray);
 }
 
 .nav {
@@ -78,4 +88,40 @@ hr {
     margin: 0;
     padding: 0.75rem;
     font-size: 2.5rem;
+    cursor: pointer;
+}
+
+.accordion {
+    width: 50%;
+}
+
+.accordion button {
+  background-color: var(--white);
+  color: var(--gray);
+  cursor: pointer;
+  width: 100%;
+  text-align: right;
+  border: 0 solid var(--gray);
+  border-width: 0.15rem 0;
+  transition: 0.4s;
+  padding: 0.25rem 2rem;
+  margin: 1rem 0 0 0.5rem;
+  display: block;
+  font-size: 1.5rem;
+}
+
+.active button, .accordion:hover button {
+  background-color: var(--medGreen);
+  color: var(--darkGreen);
+  border-color: var(--darkGreen);
+}
+
+.optionsPanel {
+  padding: 0 18px;
+  background-color: var(--lightGreen);
+  display: none;
+  overflow: hidden;
+  width: 100%;
+  margin: 0 0.5rem;
+  box-sizing: border-box;
 }
