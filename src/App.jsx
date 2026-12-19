@@ -169,7 +169,8 @@ function App() {
         <button className="submitButton" type="submit" disabled={loading}>See Children</button>
         <button className="submitButton" type="button" onClick={cladeSubmit} disabled={loading}>Make Cladogram</button>
       </form>
-      <p>A cladogram is a diagram used in cladistics to show evolutionary relations (common descent) between groups of organisms. Cladograms are a type (subset) of phylogenetic trees that do not normally show evolutionary time but are required to meet specific criteria defined by cladistics. To start try typing Hominidae, Felidae, Canidae, or maybe something bigger like Primates or Mammalia</p>
+      <p>A cladogram is a diagram used in cladistics to show evolutionary relations (common descent) between groups of organisms. Cladograms are a type (subset) of phylogenetic trees that do not normally show evolutionary time but are required to meet specific criteria defined by cladistics.</p>
+      <p>To start try typing Hominidae, Felidae, Canidae, or maybe something bigger like Primates or Mammalia</p>
     </>
   );
 }
