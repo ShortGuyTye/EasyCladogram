@@ -156,7 +156,7 @@ function App() {
           <div ref={optionsPanel} className="optionsPanel">
             <div className="options">
               <label htmlFor="levels">Number of levels: </label>
-              <input id="levels" type="number" ref={levels} defaultValue={window.sessionStorage.getItem("level")}/>
+              <input id="levels" type="number" ref={levels} defaultValue={window.sessionStorage.getItem("level") ?? 2}/>
             </div>
             <div className="options">
               <label htmlFor="commonName">Use common names?</label>
@@ -171,6 +171,7 @@ function App() {
       </form>
       <p>A cladogram is a diagram used in cladistics to show evolutionary relations (common descent) between groups of organisms. Cladograms are a type (subset) of phylogenetic trees that do not normally show evolutionary time but are required to meet specific criteria defined by cladistics.</p>
       <p>To start try typing Hominidae, Felidae, Canidae, or maybe something bigger like Primates or Mammalia</p>
+      <p><strong>Made by Mark McReynolds at the University of Maryland</strong></p>
     </>
   );
 }
